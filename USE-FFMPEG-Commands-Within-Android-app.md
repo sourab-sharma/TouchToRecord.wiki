@@ -32,9 +32,9 @@ and ending with
 
 To create your command, simply create a method in Processor.java like 
 
-`public Processor setWaterMark(String imagePath) {`
-        `this.mCommand.add("-vf");`
-        `this.mCommand.add("movie=" + imagePath + "  [watermark]; [in][watermark] overlay=main_w-overlay_w-10:10 [out]");`
-        `return this;`
-    `}`
+``public Processor setWaterMark(String imagePath) {``
+        ``this.mCommand.add("-vf");``
+        ``this.mCommand.add("movie=" + imagePath + "  [watermark]; [in][watermark] overlay=main_w-overlay_w-10:10 [out]");``
+        ``return this;``
+    ``}``
 
