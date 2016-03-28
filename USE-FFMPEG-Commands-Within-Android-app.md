@@ -15,5 +15,6 @@ You can find its call sample like:
  ```
 public static void addBitmapOverlayOnVideo(Context context, String videoPath, String bitmapPath, String outputPath, int width, int height) {
         (new Processor(getEncodingLibraryPath(context), context)).newCommand().enableOverwrite().addInputPath(videoPath).setWaterMark(bitmapPath).setThread().setPreset().setStrict().processToOutput(outputPath);
+  }
 ```
-    }
+  
