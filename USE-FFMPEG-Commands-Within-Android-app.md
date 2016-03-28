@@ -4,8 +4,8 @@ For applying filter at frame level you can take help of
 
 But for functionality like adding Watermark after video recording is finished: 
 
-1. You can add your own ffmpeg.so file -> Currently it is : ../jniLibs/armeabi-v7a/ffmpeginvoke.so
-2. Add java file to support JNI native method call -> Currently it is : co.vine.android.recorder.FFmpegInvoke
+1. You can **add your own ffmpeg.so file** -> Currently it is : ../jniLibs/armeabi-v7a/ffmpeginvoke.so
+2. **Add java file to declare JNI native method call** -> Currently it is : co.vine.android.recorder.FFmpegInvoke
 
 Now just call native method !
 Currently : com.sourab.videorecorder.util.Processor
@@ -19,7 +19,8 @@ public static void addBitmapOverlayOnVideo(Context context, String videoPath, St
 ```
 Now if you want to apply any new ffmpeg command 
 Usually there will be input path of video and output path of video.
-3. Simply create a method with in CustomUtil.java
+
+3. Simply **create a method with your own ffmpeg commands**  : here done in CustomUtil.java
 
 `(new Processor(getEncodingLibraryPath(context), context)).newCommand().enableOverwrite().addInputPath(videoPath)`
 
