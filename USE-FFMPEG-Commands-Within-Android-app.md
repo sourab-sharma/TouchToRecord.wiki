@@ -17,4 +17,12 @@ public static void addBitmapOverlayOnVideo(Context context, String videoPath, St
         (new Processor(getEncodingLibraryPath(context), context)).newCommand().enableOverwrite().addInputPath(videoPath).setWaterMark(bitmapPath).setThread().setPreset().setStrict().processToOutput(outputPath);
   }
 ```
-  
+Now if you want to apply any new ffmpeg command 
+Usually there will be input path of video and output path of video.
+3. Simply create a method with in CustomUtil.java
+
+`(new Processor(getEncodingLibraryPath(context), context)).newCommand().enableOverwrite().addInputPath(videoPath)`
+
+and ending with 
+
+`.processToOutput(outputPath)`
