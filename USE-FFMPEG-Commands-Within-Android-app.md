@@ -24,6 +24,9 @@ Usually there will be input path of video and output path of video.
 
 `(new Processor(getEncodingLibraryPath(context), context)).newCommand().enableOverwrite().addInputPath(videoPath)`
 
-and ending with 
+and inbetween your commands 
+`.setWaterMark(bitmapPath).setThread().setPreset().setStrict()`
 
+and ending with 
 `.processToOutput(outputPath)`
+
